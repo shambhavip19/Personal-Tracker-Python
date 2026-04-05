@@ -28,7 +28,7 @@ def main():
             tracker.delete_entry(id)
 
         elif choice == '5':
-            print("👋 Exiting...")
+            print("Exiting...")
             break
 
         else:
